@@ -1,1 +1,1 @@
-### © 2024 OpenHDR++ Team. Inspired by Dolby Vision, built for freedom.
+### © 2025 OpenHDR++ Team. Inspired by Dolby Vision, built for freedom.
