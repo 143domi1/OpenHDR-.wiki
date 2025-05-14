@@ -16,25 +16,25 @@
 Just copy and paste the command for your distro to get started:
 
 ### ✅ Ubuntu / Linux Mint / Debian
-`sudo apt update && sudo apt install mpv python3 python3-pip git -y && pip3 install opencv-python numpy && git clone https://github.com/yourusername/openhdrpp.git && cp openhdrpp/player/mpv_openscript.lua ~/.config/mpv/scripts/`
+`sudo apt update && sudo apt install mpv python3 python3-pip git -y && pip3 install opencv-python numpy && git clone https://github.com/yourusername/OpenHDR-.git && cp OpenHDR-/player/mpv_openscript.lua ~/.config/mpv/scripts/`
 
 ### ✅ Fedora
 
-`sudo dnf install mpv python3 python3-pip git -y && pip3 install opencv-python numpy && git clone https://github.com/yourusername/openhdrpp.git && cp openhdrpp/player/mpv_openscript.lua ~/.config/mpv/scripts/`
+`sudo dnf install mpv python3 python3-pip git -y && pip3 install opencv-python numpy && git clone https://github.com/yourusername/OpenHDR-.git && cp OpenHDR-/player/mpv_openscript.lua ~/.config/mpv/scripts/`
 
 ###  ✅ Arch Linux / Manjaro
 
-`sudo pacman -Syu --noconfirm && sudo pacman -S mpv python python-pip git --noconfirm && pip install opencv-python numpy && git clone https://github.com/yourusername/openhdrpp.git && cp openhdrpp/player/mpv_openscript.lua ~/.config/mpv/scripts/`
+`sudo pacman -Syu --noconfirm && sudo pacman -S mpv python python-pip git --noconfirm && pip install opencv-python numpy && git clone https://github.com/yourusername/openHDR-.git && cp OpenHDR-/player/mpv_openscript.lua ~/.config/mpv/scripts/`
 
 ###  ✅ openSUSE (Leap / Tumbleweed)
 
-`sudo zypper refresh && sudo zypper install mpv python3 python3-pip git -y && pip3 install opencv-python numpy && git clone https://github.com/yourusername/openhdrpp.git && cp openhdrpp/player/mpv_openscript.lua ~/.config/mpv/scripts/`
+`sudo zypper refresh && sudo zypper install mpv python3 python3-pip git -y && pip3 install opencv-python numpy && git clone https://github.com/yourusername/OpenHDR-.git && cp openHDR-/player/mpv_openscript.lua ~/.config/mpv/scripts/`
 
 ## 🧰 Manual Installation
 ### 1. Clone the Repository
 
-`git clone https://github.com/yourusername/openhdrpp.git`
-`cd openhdrpp`
+`git clone https://github.com/yourusername/OpenHDR-.git`
+`cd OpenHDR-`
 
 ### 2. Install Dependencies
 
