@@ -1,0 +1,1 @@
+### © 2024 OpenHDR++ Team. Inspired by Dolby Vision, built for freedom.
